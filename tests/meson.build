@@ -12,6 +12,7 @@ tests = [
   'umpf-series-build',
   'umpf-merge-build',
   'umpf-distribute',
+  'umpf-distribute-worktree',
   'umpf-series-tag',
   'umpf-build-tag',
   'umpf-build-tag-identical',

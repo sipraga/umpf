@@ -170,7 +170,8 @@ cleanup() {
 		exec {series_in}<&-
 		unset series_in
 	fi
-	rm -rf "${GIT_DIR}/refs/umpf"
+	${GIT} for-each-ref --format='delete %(refname)' refs/umpf/ |
+		${GIT} update-ref --stdin
 	rm -rf "${STATE}"
 
 	return ${ret}
